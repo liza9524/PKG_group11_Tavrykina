@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "wy//Cmbe3fs=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\USER\\my-project\\Lab4\\RasterLab4.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\USER\\.nuget\\packages\\microsoft.netframework.referenceassemblies\\1.0.3\\microsoft.netframework.referenceassemblies.1.0.3.nupkg.sha512",
+    "C:\\Users\\USER\\.nuget\\packages\\microsoft.netframework.referenceassemblies.net40\\1.0.3\\microsoft.netframework.referenceassemblies.net40.1.0.3.nupkg.sha512"
+  ],
+  "logs": []
+}
