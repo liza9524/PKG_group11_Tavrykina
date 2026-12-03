@@ -7,7 +7,7 @@ namespace RasterLab4
 {
     public class MainForm : Form
     {
-        readonly VirtualGrid grid = new VirtualGrid(61, 41, 30, 20);   // x: -30..30, y: -20..20
+        readonly VirtualGrid grid = new VirtualGrid(61, 41, 30, 20); 
         GridPainter painter;
         ComboBox cbAlg, cbArc;
         NumericUpDown nx1, ny1, nx2, ny2, nr, nb;
@@ -34,9 +34,9 @@ namespace RasterLab4
             TabControl tabs = new TabControl { Dock = DockStyle.Fill };
             TabPage tpGrid = new TabPage("Сетка"), tpBench = new TabPage("Бенчмарк");
             tabs.TabPages.Add(tpGrid); tabs.TabPages.Add(tpBench);
-            Controls.Add(tabs);                         // Fill добавляется первым
+            Controls.Add(tabs);                        
 
-            // ---- левая панель параметров ----
+
             FlowLayoutPanel left = new FlowLayoutPanel { Dock = DockStyle.Left, Width = 250, FlowDirection = FlowDirection.TopDown, WrapContents = false, Padding = new Padding(8), AutoScroll = true };
             Controls.Add(left);
             cbAlg = new ComboBox { DropDownStyle = ComboBoxStyle.DropDownList, Width = 220 };
@@ -54,7 +54,7 @@ namespace RasterLab4
             Add(left, "Фрагмент эллипса", cbArc); Add(left, "Масштаб (px на ячейку)", tbZoom); left.Controls.Add(go);
             left.Controls.Add(new Label { Width = 220, Height = 90, Text = "Клик по сетке: 1-й клик — точка 1 (центр), 2-й — точка 2 (для окружности — радиус)." });
 
-            // ---- вкладка «Сетка» ----
+
             painter = new GridPainter(grid) { Dock = DockStyle.Fill };
             tpGrid.Controls.Add(painter);
             lblInfo = new Label { Dock = DockStyle.Bottom, Height = 36, Text = "Целое (x, y) — центр ячейки; ячейка = [x−½, x+½] × [y−½, y+½]. Ось y направлена вверх." };
@@ -63,7 +63,7 @@ namespace RasterLab4
             lv.Columns.Add("№", 50); lv.Columns.Add("Сопроводительные вычисления", 800);
             tpGrid.Controls.Add(lv); tpGrid.Controls.Add(lblDesc); tpGrid.Controls.Add(lblInfo);
 
-            // ---- вкладка «Бенчмарк» ----
+
             TableLayoutPanel charts = new TableLayoutPanel { Dock = DockStyle.Fill, ColumnCount = 2, RowCount = 1 };
             charts.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 50)); charts.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 50));
             chCount = MakeChart("Время от числа отрезков", "число отрезков");
@@ -78,7 +78,7 @@ namespace RasterLab4
             lvBench.Columns.Add("Алгоритм", 260); lvBench.Columns.Add("100 000 отрезков, мс", 160); lvBench.Columns.Add("Относительно Брезенхема", 180);
             tpBench.Controls.Add(lvBench); tpBench.Controls.Add(top);
 
-            // ---- события ----
+
             go.Click += delegate { RunOnce(); };
             cbAlg.SelectedIndexChanged += delegate { UpdateEnabled(); RunOnce(); };
             tbZoom.ValueChanged += delegate { painter.Zoom = tbZoom.Value; };
@@ -147,7 +147,7 @@ namespace RasterLab4
             LineAlg[] algs = { RasterEngine.StepLine, RasterEngine.DDALine, RasterEngine.BresenhamLine, RasterEngine.WuLine };
             chCount.Series.Clear(); chLen.Series.Clear();
 
-            int[] warm = Benchmark.RandomLines(2000, 1024, 0, rnd);           // прогрев JIT
+            int[] warm = Benchmark.RandomLines(2000, 1024, 0, rnd);          
             foreach (LineAlg f in algs) Benchmark.TimeLines(f, warm, 2000, g);
 
             int[] counts = { 10000, 25000, 50000, 100000 };

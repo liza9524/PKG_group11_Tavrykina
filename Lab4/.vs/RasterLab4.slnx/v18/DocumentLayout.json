@@ -3,28 +3,32 @@
   "WorkspaceRootPath": "C:\\Users\\USER\\my-project\\Lab4\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{6F694C74-FBDA-7C0F-F59A-15E89FB5C989}|RasterLab4.csproj|c:\\users\\user\\my-project\\lab4\\benchmark.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6F694C74-FBDA-7C0F-F59A-15E89FB5C989}|RasterLab4.csproj|solutionrelative:benchmark.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{6F694C74-FBDA-7C0F-F59A-15E89FB5C989}|RasterLab4.csproj|c:\\users\\user\\my-project\\lab4\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F694C74-FBDA-7C0F-F59A-15E89FB5C989}|RasterLab4.csproj|solutionrelative:mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{6F694C74-FBDA-7C0F-F59A-15E89FB5C989}|RasterLab4.csproj|c:\\users\\user\\my-project\\lab4\\gridpainter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6F694C74-FBDA-7C0F-F59A-15E89FB5C989}|RasterLab4.csproj|solutionrelative:gridpainter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{6F694C74-FBDA-7C0F-F59A-15E89FB5C989}|RasterLab4.csproj|C:\\Users\\USER\\my-project\\Lab4\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{6F694C74-FBDA-7C0F-F59A-15E89FB5C989}|RasterLab4.csproj|solutionrelative:mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{6F694C74-FBDA-7C0F-F59A-15E89FB5C989}|RasterLab4.csproj|c:\\users\\user\\my-project\\lab4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6F694C74-FBDA-7C0F-F59A-15E89FB5C989}|RasterLab4.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{6F694C74-FBDA-7C0F-F59A-15E89FB5C989}|RasterLab4.csproj|c:\\users\\user\\my-project\\lab4\\virtualgrid.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F694C74-FBDA-7C0F-F59A-15E89FB5C989}|RasterLab4.csproj|solutionrelative:virtualgrid.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{6F694C74-FBDA-7C0F-F59A-15E89FB5C989}|RasterLab4.csproj|c:\\users\\user\\my-project\\lab4\\rasterengine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{6F694C74-FBDA-7C0F-F59A-15E89FB5C989}|RasterLab4.csproj|solutionrelative:rasterengine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{6F694C74-FBDA-7C0F-F59A-15E89FB5C989}|RasterLab4.csproj|c:\\users\\user\\my-project\\lab4\\virtualgrid.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6F694C74-FBDA-7C0F-F59A-15E89FB5C989}|RasterLab4.csproj|solutionrelative:virtualgrid.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{6F694C74-FBDA-7C0F-F59A-15E89FB5C989}|RasterLab4.csproj|c:\\users\\user\\my-project\\lab4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F694C74-FBDA-7C0F-F59A-15E89FB5C989}|RasterLab4.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F694C74-FBDA-7C0F-F59A-15E89FB5C989}|RasterLab4.csproj|C:\\Users\\USER\\my-project\\Lab4\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{6F694C74-FBDA-7C0F-F59A-15E89FB5C989}|RasterLab4.csproj|solutionrelative:mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F694C74-FBDA-7C0F-F59A-15E89FB5C989}|RasterLab4.csproj|c:\\users\\user\\my-project\\lab4\\gridpainter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F694C74-FBDA-7C0F-F59A-15E89FB5C989}|RasterLab4.csproj|solutionrelative:gridpainter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F694C74-FBDA-7C0F-F59A-15E89FB5C989}|RasterLab4.csproj|c:\\users\\user\\my-project\\lab4\\benchmark.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F694C74-FBDA-7C0F-F59A-15E89FB5C989}|RasterLab4.csproj|solutionrelative:benchmark.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -34,7 +38,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 7,
+          "SelectedChildIndex": 2,
           "Children": [
             {
               "$type": "Bookmark",
@@ -46,7 +50,20 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 0,
+              "Title": "MainForm.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\my-project\\Lab4\\MainForm.cs",
+              "RelativeDocumentMoniker": "MainForm.cs",
+              "ToolTip": "C:\\Users\\USER\\my-project\\Lab4\\MainForm.cs",
+              "RelativeToolTip": "MainForm.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAIwJUAAABNAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T05:11:53.919Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
               "Title": "VirtualGrid.cs",
               "DocumentMoniker": "C:\\Users\\USER\\my-project\\Lab4\\VirtualGrid.cs",
               "RelativeDocumentMoniker": "VirtualGrid.cs",
@@ -54,19 +71,21 @@
               "RelativeToolTip": "VirtualGrid.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-01T18:43:26.752Z"
+              "WhenOpened": "2026-12-01T18:43:26.752Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 2,
               "Title": "RasterEngine.cs",
               "DocumentMoniker": "C:\\Users\\USER\\my-project\\Lab4\\RasterEngine.cs",
               "RelativeDocumentMoniker": "RasterEngine.cs",
               "ToolTip": "C:\\Users\\USER\\my-project\\Lab4\\RasterEngine.cs",
               "RelativeToolTip": "RasterEngine.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGoAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAIsAAAAAAAAAAAAAAGoAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-01T18:42:15.647Z"
+              "WhenOpened": "2026-12-01T18:42:15.647Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
@@ -78,34 +97,37 @@
               "RelativeToolTip": "Program.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-01T18:42:13.921Z"
+              "WhenOpened": "2026-12-01T18:42:13.921Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 4,
               "Title": "MainForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
               "DocumentMoniker": "C:\\Users\\USER\\my-project\\Lab4\\MainForm.cs",
               "RelativeDocumentMoniker": "MainForm.cs",
-              "ToolTip": "C:\\Users\\USER\\Downloads\\RasterLab4\\MainForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
-              "RelativeToolTip": "..\\..\\Downloads\\RasterLab4\\MainForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "ToolTip": "C:\\Users\\USER\\my-project\\Lab4\\MainForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "MainForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-01T18:42:12.339Z"
+              "WhenOpened": "2026-12-01T18:42:12.339Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 5,
               "Title": "GridPainter.cs",
               "DocumentMoniker": "C:\\Users\\USER\\my-project\\Lab4\\GridPainter.cs",
               "RelativeDocumentMoniker": "GridPainter.cs",
               "ToolTip": "C:\\Users\\USER\\my-project\\Lab4\\GridPainter.cs",
               "RelativeToolTip": "GridPainter.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAADgAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAEAAAAAAAAAAAAAAADgAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-01T18:41:56.924Z"
+              "WhenOpened": "2026-12-01T18:41:56.924Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 6,
               "Title": "Benchmark.cs",
               "DocumentMoniker": "C:\\Users\\USER\\my-project\\Lab4\\Benchmark.cs",
               "RelativeDocumentMoniker": "Benchmark.cs",
