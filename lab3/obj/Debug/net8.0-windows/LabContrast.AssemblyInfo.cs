@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("LabContrast")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ef2378880678b2f715b00ce0932b08a13fdf4fde")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+2790cc76f2c9f0c7736fa5353d98e717a8f4b904")]
 [assembly: System.Reflection.AssemblyProductAttribute("LabContrast")]
 [assembly: System.Reflection.AssemblyTitleAttribute("LabContrast")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
