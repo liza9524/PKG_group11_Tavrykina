@@ -1,0 +1,208 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\USER\\my-project\\lab3\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DCB89DAB-5D2B-1B5C-C1CE-6501A4E0D420}|LabContrast.csproj|c:\\users\\user\\my-project\\lab3\\core\\pixelbuffer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCB89DAB-5D2B-1B5C-C1CE-6501A4E0D420}|LabContrast.csproj|solutionrelative:core\\pixelbuffer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCB89DAB-5D2B-1B5C-C1CE-6501A4E0D420}|LabContrast.csproj|c:\\users\\user\\my-project\\lab3\\algorithms\\clahe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCB89DAB-5D2B-1B5C-C1CE-6501A4E0D420}|LabContrast.csproj|solutionrelative:algorithms\\clahe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCB89DAB-5D2B-1B5C-C1CE-6501A4E0D420}|LabContrast.csproj|c:\\users\\user\\my-project\\lab3\\algorithms\\pointops.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCB89DAB-5D2B-1B5C-C1CE-6501A4E0D420}|LabContrast.csproj|solutionrelative:algorithms\\pointops.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCB89DAB-5D2B-1B5C-C1CE-6501A4E0D420}|LabContrast.csproj|c:\\users\\user\\my-project\\lab3\\algorithms\\equalization.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCB89DAB-5D2B-1B5C-C1CE-6501A4E0D420}|LabContrast.csproj|solutionrelative:algorithms\\equalization.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCB89DAB-5D2B-1B5C-C1CE-6501A4E0D420}|LabContrast.csproj|c:\\users\\user\\my-project\\lab3\\core\\colorspace.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCB89DAB-5D2B-1B5C-C1CE-6501A4E0D420}|LabContrast.csproj|solutionrelative:core\\colorspace.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCB89DAB-5D2B-1B5C-C1CE-6501A4E0D420}|LabContrast.csproj|c:\\users\\user\\my-project\\lab3\\core\\histogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCB89DAB-5D2B-1B5C-C1CE-6501A4E0D420}|LabContrast.csproj|solutionrelative:core\\histogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCB89DAB-5D2B-1B5C-C1CE-6501A4E0D420}|LabContrast.csproj|c:\\users\\user\\my-project\\lab3\\ui\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCB89DAB-5D2B-1B5C-C1CE-6501A4E0D420}|LabContrast.csproj|solutionrelative:ui\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCB89DAB-5D2B-1B5C-C1CE-6501A4E0D420}|LabContrast.csproj|c:\\users\\user\\my-project\\lab3\\ui\\histogrampanel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCB89DAB-5D2B-1B5C-C1CE-6501A4E0D420}|LabContrast.csproj|solutionrelative:ui\\histogrampanel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCB89DAB-5D2B-1B5C-C1CE-6501A4E0D420}|LabContrast.csproj|c:\\users\\user\\my-project\\lab3\\ui\\testimages.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCB89DAB-5D2B-1B5C-C1CE-6501A4E0D420}|LabContrast.csproj|solutionrelative:ui\\testimages.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCB89DAB-5D2B-1B5C-C1CE-6501A4E0D420}|LabContrast.csproj|c:\\users\\user\\my-project\\lab3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCB89DAB-5D2B-1B5C-C1CE-6501A4E0D420}|LabContrast.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:2:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PointOps.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\my-project\\lab3\\Algorithms\\PointOps.cs",
+              "RelativeDocumentMoniker": "Algorithms\\PointOps.cs",
+              "ToolTip": "C:\\Users\\USER\\my-project\\lab3\\Algorithms\\PointOps.cs",
+              "RelativeToolTip": "Algorithms\\PointOps.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T07:33:44.345Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Equalization.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\my-project\\lab3\\Algorithms\\Equalization.cs",
+              "RelativeDocumentMoniker": "Algorithms\\Equalization.cs",
+              "ToolTip": "C:\\Users\\USER\\my-project\\lab3\\Algorithms\\Equalization.cs",
+              "RelativeToolTip": "Algorithms\\Equalization.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAkwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T07:33:41.949Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Clahe.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\my-project\\lab3\\Algorithms\\Clahe.cs",
+              "RelativeDocumentMoniker": "Algorithms\\Clahe.cs",
+              "ToolTip": "C:\\Users\\USER\\my-project\\lab3\\Algorithms\\Clahe.cs",
+              "RelativeToolTip": "Algorithms\\Clahe.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T07:33:38.787Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ColorSpace.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\my-project\\lab3\\Core\\ColorSpace.cs",
+              "RelativeDocumentMoniker": "Core\\ColorSpace.cs",
+              "ToolTip": "C:\\Users\\USER\\my-project\\lab3\\Core\\ColorSpace.cs",
+              "RelativeToolTip": "Core\\ColorSpace.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T07:33:35.133Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Histogram.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\my-project\\lab3\\Core\\Histogram.cs",
+              "RelativeDocumentMoniker": "Core\\Histogram.cs",
+              "ToolTip": "C:\\Users\\USER\\my-project\\lab3\\Core\\Histogram.cs",
+              "RelativeToolTip": "Core\\Histogram.cs",
+              "ViewState": "AgIAAEYAAAAAAAAAAAAAAAwAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T07:33:31.89Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PixelBuffer.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\my-project\\lab3\\Core\\PixelBuffer.cs",
+              "RelativeDocumentMoniker": "Core\\PixelBuffer.cs",
+              "ToolTip": "C:\\Users\\USER\\my-project\\lab3\\Core\\PixelBuffer.cs",
+              "RelativeToolTip": "Core\\PixelBuffer.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAAuwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T07:33:27.137Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MainForm.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\my-project\\lab3\\UI\\MainForm.cs",
+              "RelativeDocumentMoniker": "UI\\MainForm.cs",
+              "ToolTip": "C:\\Users\\USER\\my-project\\lab3\\UI\\MainForm.cs",
+              "RelativeToolTip": "UI\\MainForm.cs",
+              "ViewState": "AgIAALwAAAAAAAAAAAAswAcAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T07:33:19.172Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "HistogramPanel.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\my-project\\lab3\\UI\\HistogramPanel.cs",
+              "RelativeDocumentMoniker": "UI\\HistogramPanel.cs",
+              "ToolTip": "C:\\Users\\USER\\my-project\\lab3\\UI\\HistogramPanel.cs",
+              "RelativeToolTip": "UI\\HistogramPanel.cs",
+              "ViewState": "AgIAADgAAAAAAAAAAAAswAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T07:33:09.718Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "TestImages.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\my-project\\lab3\\UI\\TestImages.cs",
+              "RelativeDocumentMoniker": "UI\\TestImages.cs",
+              "ToolTip": "C:\\Users\\USER\\my-project\\lab3\\UI\\TestImages.cs",
+              "RelativeToolTip": "UI\\TestImages.cs",
+              "ViewState": "AgIAAD0AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T07:33:05.94Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\my-project\\lab3\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\USER\\my-project\\lab3\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T07:33:01.341Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
