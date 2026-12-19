@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ClippingLab")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+02cabf5da60543157a389de98a241de560c4afbc")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+9c205f8d8cc79b0c654d412bdfa6100b17e0d872")]
 [assembly: System.Reflection.AssemblyProductAttribute("ClippingLab")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ClippingLab")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

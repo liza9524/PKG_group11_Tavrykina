@@ -33,7 +33,6 @@ public sealed class MainForm : Form
         Text = "Лабораторная 2 — информация о графических файлах";
         Width = 1350; Height = 780; StartPosition = FormStartPosition.CenterScreen;
 
-
         var top = new TableLayoutPanel { Dock = DockStyle.Fill, ColumnCount = 6 };
         top.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 100));
         top.ColumnStyles.Add(new ColumnStyle(SizeType.Absolute, 90));
@@ -46,7 +45,6 @@ public sealed class MainForm : Form
         foreach (var b in new[] { btnBrowse, btnStart, btnCancel }) b.Dock = DockStyle.Fill;
         top.Controls.AddRange(new Control[] { txtPath, btnBrowse, chkRec, chkAll, btnStart, btnCancel });
 
-
         grid.Dock = DockStyle.Fill; grid.VirtualMode = true; grid.ReadOnly = true;
         grid.AllowUserToAddRows = grid.AllowUserToDeleteRows = grid.AllowUserToResizeRows = false;
         grid.RowHeadersVisible = false; grid.MultiSelect = false; grid.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
@@ -56,7 +54,6 @@ public sealed class MainForm : Form
         grid.CellValueNeeded += (s, e) => e.Value = CellText(e.RowIndex, e.ColumnIndex);
         grid.SelectionChanged += (s, e) => { if (grid.CurrentRow != null) ShowDetails(grid.CurrentRow.Index); };
 
-
         var right = new TableLayoutPanel { Dock = DockStyle.Fill, RowCount = 2 };
         right.RowStyles.Add(new RowStyle(SizeType.Percent, 45));
         right.RowStyles.Add(new RowStyle(SizeType.Percent, 55));
@@ -65,7 +62,6 @@ public sealed class MainForm : Form
 
         var split = new SplitContainer { Dock = DockStyle.Fill, SplitterDistance = 850 };
         grid.Parent = split.Panel1; right.Parent = split.Panel2;
-
 
         var bottom = new TableLayoutPanel { Dock = DockStyle.Fill, ColumnCount = 2 };
         bottom.ColumnStyles.Add(new ColumnStyle(SizeType.Absolute, 280));
@@ -103,8 +99,14 @@ public sealed class MainForm : Form
         if (r == null) return col == 0 && row < files.Length ? Path.GetFileName(files[row]) : "…";
         return col switch
         {
-            0 => r.Name, 1 => r.Format, 2 => r.SizeText, 3 => r.DpiText, 4 => r.DepthText,
-            5 => r.Compression, 6 => Bytes(r.FileSize), _ => r.Status
+            0 => r.Name,
+            1 => r.Format,
+            2 => r.SizeText,
+            3 => r.DpiText,
+            4 => r.DepthText,
+            5 => r.Compression,
+            6 => Bytes(r.FileSize),
+            _ => r.Status
         };
     }
 
@@ -148,7 +150,7 @@ public sealed class MainForm : Form
                 var po = new ParallelOptions { CancellationToken = ct, MaxDegreeOfParallelism = Math.Max(2, Environment.ProcessorCount) };
                 Parallel.For(0, arr.Length, po, i =>
                 {
-                    var info = HeaderReader.Read(arr[i]);        
+                    var info = HeaderReader.Read(arr[i]);
                     Volatile.Write(ref res[i], info);
                     Interlocked.Increment(ref done);
                 });
@@ -189,11 +191,14 @@ public sealed class MainForm : Form
             "Сжатие: " + info.Compression,
             "Размер файла: " + Bytes(info.FileSize),
             "Статус: " + info.Status,
-            "", "── Дополнительно ──", info.Extra
+            "", "── Дополнительно ──", info.Extra,
+            "", "── Матрицы квантования ──",
+            info.Format == "JPEG"
+                ? (info.QuantTables.Length > 0 ? info.QuantTables : "нет (lossless или DQT отсутствует)")
+                : "— (только для JPEG)"
         });
         var old = pic.Image; pic.Image = bmp; old?.Dispose();
     }
-
 
     static Bitmap LoadPreview(string path)
     {
@@ -209,6 +214,6 @@ public sealed class MainForm : Form
             g.DrawImage(img, 0, 0, w, h);
             return bmp;
         }
-        catch { return null; }   
+        catch { return null; }
     }
 }
