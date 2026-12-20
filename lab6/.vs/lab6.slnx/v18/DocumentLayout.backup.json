@@ -1,14 +1,14 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\USER\\source\\repos\\lab6\\",
+  "WorkspaceRootPath": "C:\\Users\\USER\\my-project\\lab6\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{03717BB4-CA82-487A-A073-33C0946A75CB}|lab6\\lab6.csproj|c:\\users\\user\\source\\repos\\lab6\\lab6\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{03717BB4-CA82-487A-A073-33C0946A75CB}|lab6\\lab6.csproj|solutionrelative:lab6\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{30E7F149-89F5-1A50-E096-6ACD96301068}|lab6\\lab6.csproj|c:\\users\\user\\my-project\\lab6\\lab6\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{30E7F149-89F5-1A50-E096-6ACD96301068}|lab6\\lab6.csproj|solutionrelative:lab6\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{03717BB4-CA82-487A-A073-33C0946A75CB}|lab6\\lab6.csproj|c:\\users\\user\\source\\repos\\lab6\\lab6\\lab6.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
-      "RelativeMoniker": "D:0:0:{03717BB4-CA82-487A-A073-33C0946A75CB}|lab6\\lab6.csproj|solutionrelative:lab6\\lab6.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+      "AbsoluteMoniker": "D:0:0:{30E7F149-89F5-1A50-E096-6ACD96301068}|lab6\\lab6.csproj|c:\\users\\user\\my-project\\lab6\\lab6\\lab6.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{30E7F149-89F5-1A50-E096-6ACD96301068}|lab6\\lab6.csproj|solutionrelative:lab6\\lab6.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
     }
   ],
   "DocumentGroupContainers": [
@@ -32,25 +32,24 @@
               "$type": "Document",
               "DocumentIndex": 1,
               "Title": "lab6",
-              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\lab6\\lab6\\lab6.csproj",
+              "DocumentMoniker": "C:\\Users\\USER\\my-project\\lab6\\lab6\\lab6.csproj",
               "RelativeDocumentMoniker": "lab6\\lab6.csproj",
-              "ToolTip": "C:\\Users\\USER\\source\\repos\\lab6\\lab6\\lab6.csproj",
+              "ToolTip": "C:\\Users\\USER\\my-project\\lab6\\lab6\\lab6.csproj",
               "RelativeToolTip": "lab6\\lab6.csproj",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAABDAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
               "WhenOpened": "2026-12-15T17:54:18.167Z",
-              "EditorCaption": "",
               "OwnerCaption": "lab6"
             },
             {
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\lab6\\lab6\\Program.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\my-project\\lab6\\lab6\\Program.cs",
               "RelativeDocumentMoniker": "lab6\\Program.cs",
-              "ToolTip": "C:\\Users\\USER\\source\\repos\\lab6\\lab6\\Program.cs",
+              "ToolTip": "C:\\Users\\USER\\my-project\\lab6\\lab6\\Program.cs",
               "RelativeToolTip": "lab6\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGoDAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAJEDAAAAAAAAAAAiwK0DAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-15T17:51:49.956Z",
               "EditorCaption": "",
